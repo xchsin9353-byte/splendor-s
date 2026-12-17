@@ -89,12 +89,12 @@
 
     /* Sprite Helpers */
     .noble-art {
-      background-image: url('./assets/nobles.png');
+      background-image: url('./nobles.png');
       background-size: 500% 200%;
       background-repeat: no-repeat;
     }
     .card-art {
-      background-image: url('./assets/cards.png');
+      background-image: url('./cards.png');
       background-size: 500% 300%;
       background-repeat: no-repeat;
     }
